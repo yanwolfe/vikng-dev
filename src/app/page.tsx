@@ -78,9 +78,7 @@ export default async function Home({
               <ThemeToggle />
             </div>
           </div>
-          <a href="#definition-1" className="text-lg text-foreground/80 hover:text-foreground">
-            true fullstack engineer<sup>1</sup>
-          </a>
+          <p className="text-lg text-foreground/80">I build AI agents and find vulnerabilities</p>
           <p className="text-lg text-foreground/80">idea → deployment → scale</p>
         </header>
 
@@ -93,13 +91,6 @@ export default async function Home({
       <footer className="row-start-2 mt-12 text-sm text-muted-foreground">
         <div className="mx-auto w-full max-w-4xl flex items-center justify-between">
           <span>© {CURRENT_YEAR} wolfe.life</span>
-        </div>
-        <div id="definition-1" className="mx-auto mt-4 w-full max-w-4xl text-sm text-muted-foreground">
-          <span className="font-semibold text-foreground">
-            true fullstack engineer<sup>1</sup>
-          </span>{" "}
-          Full‑stack alone understates the responsibility a developer may assume. Coupled with softer skills, it becomes
-          the capacity to meet any challenge.
         </div>
       </footer>
     </div>

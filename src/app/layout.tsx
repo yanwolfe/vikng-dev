@@ -17,8 +17,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://wolfe.life"),
-  title: "Yan Wolfe, Full‑Stack Engineer",
-  description: "True full‑stack engineer. I ship end‑to‑end: idea → deployment → scale.",
+  title: "Yan Wolfe · AI Engineer · AI Security",
+  description: "I build AI agents and find vulnerabilities.",
 };
 
 export default function RootLayout({

@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import {
+  Bot,
   Shield,
   Gamepad2,
   Wallet,
@@ -110,11 +111,12 @@ export const projects: Project[] = [
     description: "Targeted Detection and Response",
     status: "in production",
     techHighlights: [
+      { label: "AI agents", icon: <Bot className="size-5" /> },
       { label: "Cloud Infrastructure", icon: <Cloud className="size-5" /> },
-      { label: "Containers", icon: <Box className="size-5" /> },
       { label: "CI/CD", icon: <GitBranch className="size-5" /> },
     ],
     allTechnologies: [
+      { label: "AI agents", icon: <Bot className="size-5" /> },
       { label: "Cloud Infrastructure", icon: <Cloud className="size-5" /> },
       { label: "Containers", icon: <Box className="size-5" /> },
       { label: "CI/CD", icon: <GitBranch className="size-5" /> },
@@ -125,16 +127,16 @@ export const projects: Project[] = [
       { label: "Backend services", icon: <Terminal className="size-5" /> },
     ],
     roles: [
+      "AI agent engineering",
       "Full-stack product development",
       "Cloud platform engineering",
-      "DevOps & release automation",
-      "Production operations & observability",
+      "Pentests & incident response",
     ],
     achievements: [
-      "Shipped production application end-to-end",
-      "Built and maintained infrastructure as code",
-      "Automated operational workflows to reduce manual overhead",
-      "Established deployment and monitoring pipelines",
+      "Built and shipped the AI SOC analyst that investigates our alerts",
+      "Co-designing the Rust platform that replaces our endpoint tooling",
+      "Built the MDR web app and its cloud infrastructure as code",
+      "Monitoring thousands of endpoints in production",
     ],
     images: [{ src: "/projects/threatlight.png", alt: "Threatlight product interface", theme: "any" }],
     icon: <Shield className="size-4" />,
